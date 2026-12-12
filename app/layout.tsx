@@ -10,23 +10,23 @@ const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "https://us.i.posth
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Vijay Kumaran — AI Automation & Web Systems Consultant",
+    default: "Vijay Kumaran — Forward Deployed AI Engineer",
     template: "%s · Vijay Kumaran",
   },
-  description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
+  description: "I turn customer problems into working web and AI systems. Self-employed since 2014; open to roles and freelance projects.",
   icons: { icon: "/icon.svg" },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
-    title: "Vijay Kumaran — AI Automation & Web Systems Consultant",
-    description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Vijay Kumaran — AI Automation & Web Systems Consultant" }],
+    title: "Vijay Kumaran — Forward Deployed AI Engineer",
+    description: "I turn customer problems into working web and AI systems. Self-employed since 2014; open to roles and freelance projects.",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Vijay Kumaran — Forward Deployed AI Engineer" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vijay Kumaran — AI Automation & Web Systems Consultant",
-    description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
+    title: "Vijay Kumaran — Forward Deployed AI Engineer",
+    description: "I turn customer problems into working web and AI systems. Self-employed since 2014; open to roles and freelance projects.",
     images: ["/og.png"],
   },
   other: {
@@ -45,9 +45,9 @@ const jsonLd = {
       url: SITE_URL,
       image: `${SITE_URL}/og.png`,
       sameAs: [GITHUB_URL, LINKEDIN_URL],
-      jobTitle: "AI Automation & Web Systems Consultant",
-      description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
-      knowsAbout: ["Web development", "AI automation", "Business systems", "Cloudflare", "Next.js"],
+      jobTitle: "Forward Deployed AI Engineer",
+      description: "I turn customer problems into working web and AI systems. Self-employed since 2014; open to roles and freelance projects.",
+      knowsAbout: ["TypeScript", "React", "Next.js", "Cloudflare Workers", "LLM and agent systems", "PostgreSQL"],
     },
     {
       "@type": "WebSite",
@@ -58,10 +58,10 @@ const jsonLd = {
     {
       "@type": "ProfessionalService",
       "@id": `${SITE_URL}/#service`,
-      name: "Vijay Kumaran — AI Automation & Web Systems Consulting",
+      name: "Vijay Kumaran — Websites, automation and AI systems",
       url: SITE_URL,
       image: `${SITE_URL}/og.png`,
-      description: "Consulting for websites, business systems, and AI automations.",
+      description: "Freelance websites, admin tools, automation and AI with human review, from scoping to launch and support.",
       areaServed: "Worldwide",
       location: {
         "@type": "Place",

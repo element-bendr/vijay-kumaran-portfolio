@@ -21,15 +21,12 @@ const PATH_TO_ROUTE: Record<string, string> = {
   "data/projects.ts": "/work",
   "app/work/pcas/page.tsx": "/work/pcas",
   "app/work/newsharness/page.tsx": "/work/newsharness",
-  "app/work/memory-os-autonomy/page.tsx": "/work/memory-os-autonomy",
-  "app/work/little-agent/page.tsx": "/work/little-agent",
   "app/work/memory-os/page.tsx": "/work/memory-os",
-  "app/work/palimpsest/page.tsx": "/work/palimpsest",
   "app/work/kpdc-trifecta/page.tsx": "/work/kpdc-trifecta",
   "app/work/steelmade/page.tsx": "/work/steelmade",
   "app/work/chronoquill/page.tsx": "/work/chronoquill",
   "app/work/artsports-content-os/page.tsx": "/work/artsports-content-os",
-  "app/work/mnemos/page.tsx": "/work/mnemos",
+  "app/work/e1m1/page.tsx": "/work/e1m1",
 };
 
 function resolveSourceHref(s: Source): string {
@@ -47,10 +44,10 @@ type AskResponse = {
 };
 
 const SUGGESTIONS = [
-  "What proves agent infrastructure experience?",
-  "How does PCAS govern AI decisions?",
-  "What evidence shows production reliability?",
-  "Compare newsharness and Memory OS Autonomy.",
+  "What has Vijay built for clients?",
+  "How does PCAS keep a person in control?",
+  "Which projects are live?",
+  "What did he do before 2014?",
 ];
 
 const API_URL = "https://vijay-kumaran-portfolio-api.random-planzz.workers.dev";
@@ -172,7 +169,7 @@ export function AskTheWork() {
 
         <MotionSection className="max-w-2xl">
           <MotionItem><SectionLabel light>Ask the work</SectionLabel></MotionItem>
-          <MotionItem><h2 className="display mt-6 text-5xl sm:text-6xl">Interrogate the evidence.</h2></MotionItem>
+          <MotionItem><h2 className="display mt-6 text-5xl sm:text-6xl">Ask about the work.</h2></MotionItem>
 
           <AnimatePresence mode="wait">
           {state.type === "idle" && (
@@ -190,7 +187,7 @@ export function AskTheWork() {
                       type="text"
                       value={question}
                       onChange={(e) => setQuestion(e.target.value)}
-                      placeholder="E.g., What proves agent infrastructure experience?"
+                      placeholder="E.g., Which projects are live?"
                       aria-label="Ask the work a question"
                       className="flex-1 border border-light-line bg-white px-4 py-3 font-mono text-sm text-ink placeholder:text-muted-light focus:border-cyan focus:outline-none"
                     />

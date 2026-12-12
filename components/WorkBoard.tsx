@@ -9,15 +9,15 @@ const O = "O";
 type Player = typeof X | typeof O | null;
 
 const CELLS: Array<{ title: string; sub: string; href: string; external?: boolean }> = [
-  { title: "PCAS", sub: "Governed career agent", href: "/work/pcas" },
-  { title: "newsharness", sub: "Claim-evidence intelligence", href: "/work/newsharness" },
-  { title: "Memory OS Autonomy", sub: "Governed autonomy", href: "/work/memory-os-autonomy" },
-  { title: "little-agent", sub: "Governed runtime", href: "/work/little-agent" },
-  { title: "memory-os", sub: "Engineering executor", href: "/work/memory-os" },
-  { title: "Palimpsest", sub: "Verifiable projection", href: "/work/palimpsest" },
-  { title: "KPDC / Trifecta", sub: "Business system", href: "/work/kpdc-trifecta" },
-  { title: "Book an audit", sub: "→ about", href: "/about#audit" },
-  { title: "Ask the work", sub: "→ evidence", href: "/#ask" },
+  { title: "KPDC", sub: "Staff approval workflow", href: "/work/kpdc-trifecta" },
+  { title: "PCAS", sub: "Person approves every send", href: "/work/pcas" },
+  { title: "SteelMade", sub: "Editable business site", href: "/work/steelmade" },
+  { title: "e1m1", sub: "Playable résumé", href: "/work/e1m1" },
+  { title: "ChronoQuill", sub: "No double-posts", href: "/work/chronoquill" },
+  { title: "Newsharness", sub: "Traceable AI summaries", href: "/work/newsharness" },
+  { title: "ArtSports", sub: "Reviewed daily", href: "/work/artsports-content-os" },
+  { title: "Memory OS", sub: "Agent memory", href: "/work/memory-os" },
+  { title: "Ask the work", sub: "→ answers", href: "/#ask" },
 ];
 
 const lines = [

@@ -8,7 +8,7 @@ export type Progress = {
 };
 
 const KEY = "vijay-progress";
-const CASE_STUDIES = ["newsharness", "memory-os", "kpdc-trifecta", "steelmade", "chronoquill", "artsports-content-os", "mnemos"];
+const CASE_STUDIES = ["kpdc-trifecta", "pcas", "steelmade", "e1m1", "chronoquill", "newsharness", "artsports-content-os", "memory-os"];
 
 export function getProgress(): Progress {
   if (typeof window === "undefined") return empty();

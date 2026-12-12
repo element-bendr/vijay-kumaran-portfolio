@@ -1,26 +1,23 @@
+// Freelance work, in the résumé's terms: "Build websites, admin tools and automation for referral
+// clients, from scoping to launch and support. Added AI systems to the work in 2024, with tested
+// outputs and human review." Each service points at work that shows it.
 export const services = [
   {
-    title: "AI Systems & Agents",
-    promise: "Governed AI workflows where model reasoning sits behind explicit software controls.",
-    bestFor: "Teams building agent workflows, AI-enabled internal tools, research systems, or model-assisted operations that need stronger reliability and accountability.",
-    output: "A bounded AI system with explicit state, authority, evidence, validation, failure handling, and human gates where consequences matter.",
+    title: "Websites and admin tools",
+    promise: "A business website, plus an admin panel so your team updates it without waiting for a developer.",
+    bestFor: "Colleges, manufacturers and service businesses that need to publish regularly. See KPDC and SteelMade.",
+    output: "A live site, a staff panel with an approval step where you need one, and support after launch.",
   },
   {
-    title: "Automation & Internal Systems",
-    promise: "Operational software that replaces fragile manual coordination with inspectable workflows.",
-    bestFor: "Teams managing recurring discovery, publishing, admin, integration, reporting, or data-processing workflows.",
-    output: "A maintainable internal system with clear inputs, state, automation boundaries, observability, and operational handover.",
+    title: "Automation",
+    promise: "Scheduled publishing and recurring tasks that run on their own and recover after a failure.",
+    bestFor: "Teams posting to WhatsApp or Instagram on a schedule, or collecting the same data every day. See ChronoQuill.",
+    output: "A service that runs on schedule, doesn't double-post, and tells you when something needs a look.",
   },
   {
-    title: "Production Web Systems",
-    promise: "Fast, secure, maintainable web platforms built around real business workflows.",
-    bestFor: "Institutions, consultants, brands, catalogue businesses, and service organizations that need more than a disposable marketing page.",
-    output: "A production web platform with deployment, content/admin workflows where needed, documentation, and maintainable infrastructure.",
-  },
-  {
-    title: "Systems Audit",
-    promise: "An evidence-led review of architecture, AI boundaries, reliability, failure modes, and unnecessary complexity.",
-    bestFor: "Existing AI, automation, internal-tool, or web projects that work partially but need a credible path to production readiness.",
-    output: "A prioritized written assessment covering what to keep, fix, simplify, verify, automate, or stop building.",
+    title: "AI with human review",
+    promise: "AI that drafts and sorts, with software checking its output and a person approving what goes out.",
+    bestFor: "Content planning, lead and job triage, and summaries you need to trace back to sources. See PCAS and ArtSports.",
+    output: "Tested outputs, safe fallbacks, and an approval step before anything is published or sent.",
   },
 ];

@@ -38,7 +38,7 @@ export function AskHero() {
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Ask about architecture or proof…"
+            placeholder="Ask about the work…"
             className="flex-1 border border-white/[0.08] bg-transparent px-3 py-2 text-xs text-muted-dark placeholder:text-muted-dark/40 focus:border-cyan/40 focus:outline-none"
           />
           <button
