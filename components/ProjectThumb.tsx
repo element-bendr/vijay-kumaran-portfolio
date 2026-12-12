@@ -1,11 +1,10 @@
 const ALT_TEXT: Record<string, string> = {
-  newsharness: "Cloudflare-native daily news intelligence system dashboard",
+  newsharness: "Newsharness daily news pipeline",
   "memory-os": "AI coding-agent memory system architecture",
-  "kpdc-trifecta": "Institutional publishing system for KPDC college",
-  steelmade: "Production furniture brand website design",
+  "kpdc-trifecta": "KPDC Degree College website",
+  steelmade: "SteelMade furniture website",
   chronoquill: "WhatsApp publishing automation interface",
   "artsports-content-os": "Structured content automation for sports and arts publishing",
-  mnemos: "Governed AI memory prototype interface",
 };
 
 const PROJECT_IMAGES: Record<string, string> = {

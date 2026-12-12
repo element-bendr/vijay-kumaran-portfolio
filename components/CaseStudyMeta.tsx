@@ -3,7 +3,6 @@
 import { ProjectThumb } from "@/components/ProjectThumb";
 
 const LIVE_URLS: Record<string, string[]> = {
-  newsharness: ["https://cf-news-intel-agent.random-planzz.workers.dev/"],
   "kpdc-trifecta": ["https://www.kpcollege.in/", "https://kalyanipatillawcollege.in/"],
   steelmade: ["https://steelmade.co.in/"],
 };

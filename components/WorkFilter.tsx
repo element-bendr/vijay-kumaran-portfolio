@@ -7,7 +7,7 @@ import { ProjectMark } from "@/components/site";
 import { ProjectThumb } from "@/components/ProjectThumb";
 import type { Project } from "@/data/projects";
 
-const BUCKETS = ["All", "AI Systems", "Business Systems", "Automation", "Websites"] as const;
+const BUCKETS = ["All", "Client work", "Own builds"] as const;
 type Bucket = (typeof BUCKETS)[number];
 
 export function WorkFilter({ projects }: { projects: Project[] }) {
