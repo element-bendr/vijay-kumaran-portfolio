@@ -4,7 +4,7 @@ const IMAGE = {
   url: "/og.png",
   width: 1200,
   height: 630,
-  alt: "Vijay Kumaran — AI Automation & Web Systems Consultant",
+  alt: "Vijay Kumaran — Forward Deployed AI Engineer",
 };
 
 export function createMetadata({

@@ -15,7 +15,7 @@ import { createMetadata } from "@/src/lib/seo";
 
 export const metadata: Metadata = createMetadata({
   path: "/",
-  title: "AI Systems Engineer & Agentic Infrastructure · Vijay Kumaran",
+  title: "Forward Deployed AI Engineer · Vijay Kumaran",
   description: "Production-oriented AI systems, governed agents, business automation, and web platforms built with deterministic controls, evidence, and real deployment discipline.",
 });
 
@@ -25,7 +25,7 @@ export default function Home() {
       <MotionHero className="relative mx-auto max-w-7xl px-6 pb-16 pt-16 sm:px-10 lg:px-16 lg:pb-20 lg:pt-20">
         <div className="grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
           <div>
-            <HeroItem><SectionLabel>AI Systems Engineer · Agentic Infrastructure</SectionLabel></HeroItem>
+            <HeroItem><SectionLabel>Forward Deployed AI Engineer · Mumbai or remote</SectionLabel></HeroItem>
             <HeroItem><p className="mt-1 max-w-xl font-mono text-[13px] leading-relaxed tracking-[.01em] text-muted-dark">Governed agents. Deterministic control planes. Production automation with evidence behind the claims.</p></HeroItem>
             <HeroItem><MaskedHeadline className="display mt-7 max-w-5xl text-[clamp(3.5rem,7.4vw,7.5rem)] leading-[.92]"><MaskedLine>AI systems.</MaskedLine><MaskedLine>Governed agents.</MaskedLine><MaskedLine><span className="text-cyan">Production infrastructure.</span></MaskedLine></MaskedHeadline></HeroItem>
             <HeroItem><h2 className="mt-4 max-w-3xl font-mono text-xl leading-relaxed tracking-tight text-muted-dark">Applied AI engineering for systems that have to keep working after the demo ends.</h2></HeroItem>

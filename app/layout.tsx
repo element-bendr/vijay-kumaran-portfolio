@@ -10,7 +10,7 @@ const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "https://us.i.posth
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Vijay Kumaran — AI Automation & Web Systems Consultant",
+    default: "Vijay Kumaran — Forward Deployed AI Engineer",
     template: "%s · Vijay Kumaran",
   },
   description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    title: "Vijay Kumaran — AI Automation & Web Systems Consultant",
+    title: "Vijay Kumaran — Forward Deployed AI Engineer",
     description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Vijay Kumaran — AI Automation & Web Systems Consultant" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Vijay Kumaran — Forward Deployed AI Engineer" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vijay Kumaran — AI Automation & Web Systems Consultant",
+    title: "Vijay Kumaran — Forward Deployed AI Engineer",
     description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
     images: ["/og.png"],
   },
@@ -45,7 +45,7 @@ const jsonLd = {
       url: SITE_URL,
       image: `${SITE_URL}/og.png`,
       sameAs: [GITHUB_URL, LINKEDIN_URL],
-      jobTitle: "AI Automation & Web Systems Consultant",
+      jobTitle: "Forward Deployed AI Engineer",
       description: "Practical websites, business systems, and AI automations that reduce manual work and run reliably every day.",
       knowsAbout: ["Web development", "AI automation", "Business systems", "Cloudflare", "Next.js"],
     },
